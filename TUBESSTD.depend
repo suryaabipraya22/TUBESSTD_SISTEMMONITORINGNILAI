@@ -1,0 +1,12 @@
+# depslib dependency file v1.0
+1765354254 source:c:\kuliah\semester3\strukdat\tubesstd\bst.cpp
+	"bst.h"
+	"tree.h"
+
+1765354597 c:\kuliah\semester3\strukdat\tubesstd\bst.h
+	<iostream>
+
+1765354259 source:c:\kuliah\semester3\strukdat\tubesstd\main.cpp
+	"bst.h"
+	<iostream>
+
