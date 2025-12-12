@@ -6,6 +6,18 @@ using namespace std;
 int main() {
     adrNode root;
     createTree(root);
+    
+    // Data Dummynya
+    insertNode(root, createNode(50));
+    insertNode(root, createNode(30));
+    insertNode(root, createNode(70));
+    insertNode(root, createNode(20));
+    insertNode(root, createNode(40));
+    insertNode(root, createNode(60));
+    insertNode(root, createNode(80));
+    insertNode(root, createNode(35));
+    insertNode(root, createNode(45));
+    insertNode(root, createNode(65));
 
     int pilihan = -1; // Inisialisasi agar masuk loop
     int val, L, R;
